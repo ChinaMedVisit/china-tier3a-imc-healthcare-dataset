@@ -3,10 +3,10 @@ Dual License — ChinaMedVisit Open Healthcare Benchmark Dataset
 
 1. Data & Documentation License (CC-BY-4.0)
 -------------------------------------------
-All structured datasets under `data/`, schema metadata (`datapackage.json`,
-`kaggle/dataset-metadata.json`), and documentation (`README.md`, `CITATION.cff`)
-are licensed under the Creative Commons Attribution 4.0 International License
-(CC BY 4.0).
+All structured datasets (`hospitals.csv`, `hospitals.json`, and files under `data/`),
+schema metadata (`datapackage.json`, `kaggle/dataset-metadata.json`), and documentation
+(`README.md`, `methodology.md`, `CHANGELOG.md`, `CITATION.cff`) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 You are free to:
 - Share — copy and redistribute the material in any medium or format for any purpose.
@@ -18,8 +18,8 @@ Under the following terms:
   and indicate if changes were made. Recommended citation:
 
     ChinaMedVisit Research Desk (2026). China Tier-3A International Medical Center
-    Directory & Cross-Border Out-of-Pocket Medical Cost Benchmarks (v2026.11) [Dataset].
-    https://chinamedvisit.com/cost-calculator
+    Directory & Cross-Border Medical Cost Benchmarks (v2026.12) [Dataset].
+    Zenodo. https://doi.org/10.5281/zenodo.24488827 | Live JSON: https://chinamedvisit.com/data/hospitals.json
 
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 

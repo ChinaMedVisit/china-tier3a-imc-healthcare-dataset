@@ -2,21 +2,28 @@ cff-version: 1.2.0
 title: "China Tier-3A International Medical Center (IMC) Directory & Cross-Border Medical Cost Benchmarks (2026)"
 message: "If you use this dataset in research, journalism, policy analysis, or software, please cite it using the metadata below (CC-BY-4.0)."
 type: dataset
-version: "2026.11.0"
-date-released: "2026-11-24"
-doi: "10.5281/zenodo.24488828"
+version: "2026.12"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.24488827"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/ChinaMedVisit/china-tier3a-imc-healthcare-dataset"
-url: "https://chinamedvisit.com/cost-calculator"
+url: "https://chinamedvisit.com/data/hospitals.json"
 abstract: >-
   Structured cross-border healthcare benchmark dataset compiled by ChinaMedVisit
-  covering 76 verified Chinese hospitals across 10 major cities (74 public Grade-3A
-  International Medical Centers and 2 JCI-accredited private international hospitals),
-  12 core clinical procedure out-of-pocket cost benchmarks comparing China Tier-3A IMC,
-  China private international clinics, US self-pay averages, and UK private rates,
-  4 ancillary medical-travel coordination items, 4 bundled multi-day care presets,
-  24 frontier specialty clinical therapies across 8 specialties, and 12 specialty
-  deep-dive comparison benchmarks.
+  covering 112 verified hospitals across 13 Chinese cities
+  (96 public Tier-3A International Medical Centers,
+  8 foreign-invested private international hospitals,
+  5 domestic private tertiary/specialty hospitals,
+  1 Lecheng licensed medical platform,
+  1 municipal proton and heavy-ion center,
+  and 1 university-affiliated non-profit tertiary hospital),
+  with deterministic field-level directory coverage (112/112
+  source-linked official portals and phone numbers listed, 70/112
+  accreditations and official designations listed, 84/112
+  direct-billing insurer lists, 17/112 public international
+  intake emails, and explicit zero per-hospital binding package prices), three-tier hospital relationship
+  disclosures, and companion out-of-pocket cost benchmarks. Strictly institutional metadata with zero patient
+  records or PHI.
 authors:
   - name: "ChinaMedVisit Research Desk"
     website: "https://chinamedvisit.com"
@@ -29,25 +36,35 @@ keywords:
   - china-healthcare
   - tier-3a-hospitals
   - international-medical-center
+  - hospital-directory
   - medical-cost-benchmarks
   - medical-tourism
   - cross-border-healthcare
   - health-economics
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24488827"
+    description: "Zenodo Concept DOI (resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24488828"
+    description: "Zenodo Version v2026.11.0 archival DOI (76 hospitals / 10 cities)"
+  - type: url
+    value: "https://chinamedvisit.com/data/hospitals.json"
+    description: "Live machine-readable JSON endpoint (112 verified hospitals across 13 cities)"
   - type: url
     value: "https://chinamedvisit.com/hospitals"
-    description: "Live searchable directory of 76 verified hospitals across 10 Chinese cities"
+    description: "Live searchable directory of 112 verified hospitals across 13 Chinese cities"
   - type: url
     value: "https://chinamedvisit.com/cost-calculator"
     description: "Interactive out-of-pocket medical cost calculator (RMB/USD/EUR/GBP/AUD/CAD/SGD)"
 preferred-citation:
   type: dataset
-  title: "China Tier-3A International Medical Center (IMC) Directory & Cross-Border Medical Cost Benchmarks (2026)"
+  title: "China Tier-3A International Medical Center (IMC) Directory & Cross-Border Medical Cost Benchmarks (v2026.12)"
   authors:
     - name: "ChinaMedVisit Research Desk"
   year: 2026
-  version: "2026.11.0"
-  doi: "10.5281/zenodo.24488828"
+  version: "2026.12"
+  doi: "10.5281/zenodo.24488827"
   publisher:
     name: "Zenodo"
-  url: "https://zenodo.org/records/24488828"
+  url: "https://doi.org/10.5281/zenodo.24488827"
